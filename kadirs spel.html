@@ -1,0 +1,57 @@
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Intro</title>
+</head>
+<body>
+  <script src="http://koda.nu/simple.js">
+   
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Intro</title>
+</head>
+<body>
+  <script src="http://koda.nu/simple.js">
+   
+var player = {
+    x: 250,
+    y: 380,
+    size: 20,
+    speed: 5
+};
+
+// Enemies
+var enemy = [];
+
+var points = 0;
+var level = 1;
+var gameOver = false;
+
+// enemy 1
+enemy[0] = {
+    x: random(700) + 50,
+    y:0,
+    size: 30,
+    speed:7
+};
+
+funktion update(){
+    
+    // Game over
+    if(gameOver == true){
+        clearScreen();
+        text(300,220,40, "GAME OVER HAHA", "red");
+        return;
+    }
+    
+    clearScreen();
+}
+
+  </script>
+</body>
+</html> 
+ 
