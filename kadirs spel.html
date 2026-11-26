@@ -36,7 +36,7 @@ enemy[0] = {
     x: random(700) + 50,
     y:0,
     size: 30,
-    speed:7
+    speed:7,
 };
 
 funktion update(){
@@ -49,9 +49,13 @@ funktion update(){
     }
     
     clearScreen();
+
+    //bakgrund
+
+    rectangle(0,0,800,500, "lightblue");
+    rectangle(0,430,800,70, "green");
 }
 
   </script>
 </body>
 </html> 
- 
